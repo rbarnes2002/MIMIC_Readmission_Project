@@ -364,7 +364,7 @@ Clone the GitHub repository:
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
+git clone https://github.com/rbarnes2002/MIMIC_Readmission_Project.git
 
 cd MIMIC\_Readmission\_Project
 
