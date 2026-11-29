@@ -358,7 +358,7 @@ The project was developed using:
 
 
 
-Clone the GitHub repository:
+Clone the GitHub repository and create the models and data folders:
 
 
 
@@ -369,7 +369,14 @@ git clone https://github.com/rbarnes2002/MIMIC_Readmission_Project.git
 cd MIMIC\_Readmission\_Project
 
 ```
+Then you will want to create the Models/Data Folders
 
+```bash
+
+mkdir data
+mkdir models
+
+```
 
 
 \### 2. Obtain MIMIC-IV Access
