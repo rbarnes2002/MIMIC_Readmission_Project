@@ -1,0 +1,19 @@
+
+# MIMIC-IV data and derived datasets
+data/
+*.csv
+*.csv.gz
+*.parquet
+
+# Trained model artifacts
+models/
+*.pt
+*.pth
+*.joblib
+*.pkl
+
+# Local Anaconda project configuration
+anaconda_projects/
+
+# Jupyter checkpoint folders at any directory level
+**/.ipynb_checkpoints/
